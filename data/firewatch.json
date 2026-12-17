@@ -1,134 +1,6 @@
 [
   {
     "propertyName": "Property name not yet verified",
-    "address": "3400 block of Cypress Pond Drive, Charlotte NC",
-    "county": "Mecklenburg",
-    "propertyType": "Needs Property Verification",
-    "fireDate": "2026-12-16",
-    "sourceTitle": "Charlotte Fire X social post",
-    "sourceUrl": "https://x.com/CharlotteFD/status/2133132561564209307",
-    "sourceType": "Official social media",
-    "opportunityScore": 55,
-    "status": "New Fire",
-    "whyFlagged": "Clean CharlotteFD social post matched fire-incident language: D) [@CharlotteFD](https://x.com/CharlotteFD) [6h](https://x.com/CharlotteFD/status/2133300676377923969) Structure Fire: 3400 block of Cypress Pond Drive. Engine 22 on scene with command fire showing on arrival. ![Image 6: Image](https://pbs.twimg.com/media/HZsBqA5WIAAwPq6?format=jpg&name=large) [View media](https://x.com/CharlotteFD/status/2133300676377923969/photo/1) 2 7 664 * [](https://x.com/CharlotteFD/status/2133132561564209307) [![Image 7: @CharlotteFD](https://pbs.twimg.com/profile_images/1521164170967896066/KJkt_wHY_normal.jpg)](https://x.com/CharlotteFD) [Charlotte Fire Dept](https://x.com/CharlotteFD) [@CharlotteFD](https://x.com/CharlotteFD) [17h](https://x.com/CharlotteFD/status/",
-    "whyThisMatters": "This is an early-warning social lead, not a fully verified property record. Use the post link to verify the exact location and property name. If confirmed, the opportunity may involve fire restoration, smoke cleaning, suppression-water mitigation, emergency board-up, reconstruction, or exterior damage review before the public incident dataset catches up.",
-    "recommendedServices": [
-      "Fire Restoration",
-      "Smoke Cleaning",
-      "Water Mitigation Review",
-      "Emergency Board-Up Review",
-      "Reconstruction Review",
-      "Exterior Damage Review"
-    ],
-    "incidentCode": 100,
-    "incidentType": "100 Social fire lead from CharlotteFD - verified status URL required",
-    "incidentNumber": "social-CharlotteFD-2133132561564209307",
-    "propertyLoss": 0,
-    "contentsLoss": 0,
-    "ageDays": 0,
-    "dateLoaded": "2026-12-17T02:42:00.234Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
-    "buildVersion": "v16-sort-search-diagnostics",
-    "socialText": "D) [@CharlotteFD](https://x.com/CharlotteFD) [6h](https://x.com/CharlotteFD/status/2133300676377923969) Structure Fire: 3400 block of Cypress Pond Drive. Engine 22 on scene with command fire showing on arrival. ![Image 6: Image](https://pbs.twimg.com/media/HZsBqA5WIAAwPq6?format=jpg&name=large) [View media](https://x.com/CharlotteFD/status/2133300676377923969/photo/1) 2 7 664 * [](https://x.com/CharlotteFD/status/2133132561564209307) [![Image 7: @CharlotteFD](https://pbs.twimg.com/profile_images/1521164170967896066/KJkt_wHY_normal.jpg)](https://x.com/CharlotteFD) [Charlotte Fire Dept](https://x.com/CharlotteFD) [@CharlotteFD](https://x.com/CharlotteFD) [17h](https://x.com/CharlotteFD/status/"
-  },
-  {
-    "propertyName": "Property name not yet verified",
-    "address": "6200 block of Winged Elm Court, Charlotte NC",
-    "county": "Mecklenburg",
-    "propertyType": "Needs Property Verification",
-    "fireDate": "2026-12-15",
-    "sourceTitle": "Charlotte Fire X social post",
-    "sourceUrl": "https://x.com/CharlotteFD/status/2132959204801695855",
-    "sourceType": "Official social media",
-    "opportunityScore": 55,
-    "status": "New Fire",
-    "whyFlagged": "Clean CharlotteFD social post matched fire-incident language: [@CharlotteFD](https://x.com/CharlotteFD) [17h](https://x.com/CharlotteFD/status/2133132561564209307) Structure Fire: 6200 block of Winged Elm Court. Engine 65 on scene with command. ![Image 8: Image](https://pbs.twimg.com/media/HZpnKiiWQAACCbG?format=jpg&name=large) [View media](https://x.com/CharlotteFD/status/2133132561564209307/photo/1) 1 6 829 * [](https://x.com/CharlotteFD/status/2132959204801695855) [![Image 9: @CharlotteFD](https://pbs.twimg.com/profile_images/1521164170967896066/KJkt_wHY_normal.jpg)](https://x.com/CharlotteFD) [Charlotte Fire Dept](https://x.com/CharlotteFD) [@CharlotteFD](https://x.com/CharlotteFD) [Dec 15](https://x.com/CharlotteFD/status/2132959204801695855) Stru",
-    "whyThisMatters": "This is an early-warning social lead, not a fully verified property record. Use the post link to verify the exact location and property name. If confirmed, the opportunity may involve fire restoration, smoke cleaning, suppression-water mitigation, emergency board-up, reconstruction, or exterior damage review before the public incident dataset catches up.",
-    "recommendedServices": [
-      "Fire Restoration",
-      "Smoke Cleaning",
-      "Water Mitigation Review",
-      "Emergency Board-Up Review",
-      "Reconstruction Review",
-      "Exterior Damage Review"
-    ],
-    "incidentCode": 100,
-    "incidentType": "100 Social fire lead from CharlotteFD - verified status URL required",
-    "incidentNumber": "social-CharlotteFD-2132959204801695855",
-    "propertyLoss": 0,
-    "contentsLoss": 0,
-    "ageDays": 1,
-    "dateLoaded": "2026-12-17T02:42:00.234Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
-    "buildVersion": "v16-sort-search-diagnostics",
-    "socialText": "[@CharlotteFD](https://x.com/CharlotteFD) [17h](https://x.com/CharlotteFD/status/2133132561564209307) Structure Fire: 6200 block of Winged Elm Court. Engine 65 on scene with command. ![Image 8: Image](https://pbs.twimg.com/media/HZpnKiiWQAACCbG?format=jpg&name=large) [View media](https://x.com/CharlotteFD/status/2133132561564209307/photo/1) 1 6 829 * [](https://x.com/CharlotteFD/status/2132959204801695855) [![Image 9: @CharlotteFD](https://pbs.twimg.com/profile_images/1521164170967896066/KJkt_wHY_normal.jpg)](https://x.com/CharlotteFD) [Charlotte Fire Dept](https://x.com/CharlotteFD) [@CharlotteFD](https://x.com/CharlotteFD) [Dec 15](https://x.com/CharlotteFD/status/2132959204801695855) Stru"
-  },
-  {
-    "propertyName": "Property name not yet verified",
-    "address": "9500 block of Albermarle Road, Charlotte NC",
-    "county": "Mecklenburg",
-    "propertyType": "Needs Property Verification",
-    "fireDate": "2026-12-15",
-    "sourceTitle": "Charlotte Fire X social post",
-    "sourceUrl": "https://x.com/CharlotteFD/status/2132830690336973094",
-    "sourceType": "Official social media",
-    "opportunityScore": 55,
-    "status": "New Fire",
-    "whyFlagged": "Clean CharlotteFD social post matched fire-incident language: ttps://x.com/CharlotteFD) [Dec 15](https://x.com/CharlotteFD/status/2132959204801695855) Structure Fire: 9500 block of Albermarle Road. Engine 40 on scene with command fire showing on arrival. ![Image 10: Image](https://pbs.twimg.com/media/HZnK-ocXEAAEDvr?format=jpg&name=large) [View media](https://x.com/CharlotteFD/status/2132959204801695855/photo/1) 1 3 8 1K * [](https://x.com/CharlotteFD/status/2132830690336973094) [![Image 11: @CharlotteFD](https://pbs.twimg.com/profile_images/1521164170967896066/KJkt_wHY_normal.jpg)](https://x.com/CharlotteFD) [Charlotte Fire Dept](https://x.com/CharlotteFD) [@CharlotteFD](https://x.com/CharlotteFD) [Dec 15](https://x.com/CharlotteFD/status/213283069033",
-    "whyThisMatters": "This is an early-warning social lead, not a fully verified property record. Use the post link to verify the exact location and property name. If confirmed, the opportunity may involve fire restoration, smoke cleaning, suppression-water mitigation, emergency board-up, reconstruction, or exterior damage review before the public incident dataset catches up.",
-    "recommendedServices": [
-      "Fire Restoration",
-      "Smoke Cleaning",
-      "Water Mitigation Review",
-      "Emergency Board-Up Review",
-      "Reconstruction Review",
-      "Exterior Damage Review"
-    ],
-    "incidentCode": 100,
-    "incidentType": "100 Social fire lead from CharlotteFD - verified status URL required",
-    "incidentNumber": "social-CharlotteFD-2132830690336973094",
-    "propertyLoss": 0,
-    "contentsLoss": 0,
-    "ageDays": 1,
-    "dateLoaded": "2026-12-17T02:42:00.234Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
-    "buildVersion": "v16-sort-search-diagnostics",
-    "socialText": "ttps://x.com/CharlotteFD) [Dec 15](https://x.com/CharlotteFD/status/2132959204801695855) Structure Fire: 9500 block of Albermarle Road. Engine 40 on scene with command fire showing on arrival. ![Image 10: Image](https://pbs.twimg.com/media/HZnK-ocXEAAEDvr?format=jpg&name=large) [View media](https://x.com/CharlotteFD/status/2132959204801695855/photo/1) 1 3 8 1K * [](https://x.com/CharlotteFD/status/2132830690336973094) [![Image 11: @CharlotteFD](https://pbs.twimg.com/profile_images/1521164170967896066/KJkt_wHY_normal.jpg)](https://x.com/CharlotteFD) [Charlotte Fire Dept](https://x.com/CharlotteFD) [@CharlotteFD](https://x.com/CharlotteFD) [Dec 15](https://x.com/CharlotteFD/status/213283069033"
-  },
-  {
-    "propertyName": "Property name not yet verified",
-    "address": "600 block of Bradford Drive, Charlotte NC",
-    "county": "Mecklenburg",
-    "propertyType": "Needs Property Verification",
-    "fireDate": "2026-12-11",
-    "sourceTitle": "Charlotte Fire X social post",
-    "sourceUrl": "https://x.com/CharlotteFD/status/2131471058855473467",
-    "sourceType": "Official social media",
-    "opportunityScore": 55,
-    "status": "New Fire",
-    "whyFlagged": "Clean CharlotteFD social post matched fire-incident language: //x.com/CharlotteFD) [Dec 15](https://x.com/CharlotteFD/status/2132830690336973094) Structure Fire: 600 block of Bradford Drive. Engine 13 on scene with command smoke showing. ![Image 12: Image](https://pbs.twimg.com/media/HZlWF-AWEAANbUp?format=jpg&name=large) [View media](https://x.com/CharlotteFD/status/2132830690336973094/photo/1) 1 1 8 1K * [](https://x.com/CharlotteFD/status/2131471058855473467) [![Image 13: @CharlotteFD](https://pbs.twimg.com/profile_images/1521164170967896066/KJkt_wHY_normal.jpg)](https://x.com/CharlotteFD) [Charlotte Fire Dept](https://x.com/CharlotteFD) [@CharlotteFD](https://x.com/CharlotteFD) [Dec 11](https://x.com/CharlotteFD/status/2131471058855473467) Structur",
-    "whyThisMatters": "This is an early-warning social lead, not a fully verified property record. Use the post link to verify the exact location and property name. If confirmed, the opportunity may involve fire restoration, smoke cleaning, suppression-water mitigation, emergency board-up, reconstruction, or exterior damage review before the public incident dataset catches up.",
-    "recommendedServices": [
-      "Fire Restoration",
-      "Smoke Cleaning",
-      "Water Mitigation Review",
-      "Emergency Board-Up Review",
-      "Reconstruction Review",
-      "Exterior Damage Review"
-    ],
-    "incidentCode": 100,
-    "incidentType": "100 Social fire lead from CharlotteFD - verified status URL required",
-    "incidentNumber": "social-CharlotteFD-2131471058855473467",
-    "propertyLoss": 0,
-    "contentsLoss": 0,
-    "ageDays": 5,
-    "dateLoaded": "2026-12-17T02:42:00.234Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
-    "buildVersion": "v16-sort-search-diagnostics",
-    "socialText": "//x.com/CharlotteFD) [Dec 15](https://x.com/CharlotteFD/status/2132830690336973094) Structure Fire: 600 block of Bradford Drive. Engine 13 on scene with command smoke showing. ![Image 12: Image](https://pbs.twimg.com/media/HZlWF-AWEAANbUp?format=jpg&name=large) [View media](https://x.com/CharlotteFD/status/2132830690336973094/photo/1) 1 1 8 1K * [](https://x.com/CharlotteFD/status/2131471058855473467) [![Image 13: @CharlotteFD](https://pbs.twimg.com/profile_images/1521164170967896066/KJkt_wHY_normal.jpg)](https://x.com/CharlotteFD) [Charlotte Fire Dept](https://x.com/CharlotteFD) [@CharlotteFD](https://x.com/CharlotteFD) [Dec 11](https://x.com/CharlotteFD/status/2131471058855473467) Structur"
-  },
-  {
-    "propertyName": "Property name not yet verified",
     "address": "0 W I-485 INNER HY, Charlotte NC",
     "county": "Mecklenburg",
     "propertyType": "Needs Property Verification",
@@ -155,7 +27,7 @@
     "contentsLoss": 0,
     "ageDays": 171,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -184,7 +56,7 @@
     "contentsLoss": 0,
     "ageDays": 171,
     "dateLoaded": "2026-12-12T04:46:48.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -213,7 +85,7 @@
     "contentsLoss": 0,
     "ageDays": 171,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -242,7 +114,7 @@
     "contentsLoss": 0,
     "ageDays": 171,
     "dateLoaded": "2026-12-12T04:46:48.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -275,7 +147,7 @@
     "contentsLoss": 0,
     "ageDays": 171,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -306,7 +178,7 @@
     "contentsLoss": 0,
     "ageDays": 172,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -337,7 +209,7 @@
     "contentsLoss": 5000,
     "ageDays": 172,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -366,7 +238,7 @@
     "contentsLoss": 0,
     "ageDays": 172,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -395,7 +267,7 @@
     "contentsLoss": 0,
     "ageDays": 172,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -427,7 +299,7 @@
     "contentsLoss": 50,
     "ageDays": 172,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -458,7 +330,7 @@
     "contentsLoss": 0,
     "ageDays": 173,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -491,7 +363,7 @@
     "contentsLoss": 3000,
     "ageDays": 173,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -520,7 +392,7 @@
     "contentsLoss": 0,
     "ageDays": 173,
     "dateLoaded": "2026-12-12T04:46:48.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -552,7 +424,7 @@
     "contentsLoss": 50,
     "ageDays": 173,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -581,7 +453,7 @@
     "contentsLoss": 0,
     "ageDays": 173,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -610,7 +482,7 @@
     "contentsLoss": 0,
     "ageDays": 173,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -643,7 +515,7 @@
     "contentsLoss": 100,
     "ageDays": 173,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -672,7 +544,7 @@
     "contentsLoss": 0,
     "ageDays": 173,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -701,7 +573,7 @@
     "contentsLoss": 0,
     "ageDays": 174,
     "dateLoaded": "2026-12-12T04:46:48.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -733,7 +605,7 @@
     "contentsLoss": 3000,
     "ageDays": 174,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -762,7 +634,7 @@
     "contentsLoss": 0,
     "ageDays": 174,
     "dateLoaded": "2026-12-12T04:46:48.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -791,7 +663,7 @@
     "contentsLoss": 0,
     "ageDays": 175,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -820,7 +692,7 @@
     "contentsLoss": 0,
     "ageDays": 175,
     "dateLoaded": "2026-12-12T04:46:48.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -851,7 +723,7 @@
     "contentsLoss": 0,
     "ageDays": 175,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -880,7 +752,7 @@
     "contentsLoss": 0,
     "ageDays": 175,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -910,7 +782,7 @@
     "contentsLoss": 0,
     "ageDays": 175,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -939,7 +811,7 @@
     "contentsLoss": 0,
     "ageDays": 175,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -968,7 +840,7 @@
     "contentsLoss": 0,
     "ageDays": 175,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -998,7 +870,7 @@
     "contentsLoss": 0,
     "ageDays": 175,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1027,7 +899,7 @@
     "contentsLoss": 0,
     "ageDays": 175,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1056,7 +928,7 @@
     "contentsLoss": 0,
     "ageDays": 175,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1089,7 +961,7 @@
     "contentsLoss": 100,
     "ageDays": 175,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1122,7 +994,7 @@
     "contentsLoss": 25000,
     "ageDays": 175,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1155,7 +1027,7 @@
     "contentsLoss": 20000,
     "ageDays": 175,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1184,7 +1056,7 @@
     "contentsLoss": 0,
     "ageDays": 176,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1213,7 +1085,7 @@
     "contentsLoss": 0,
     "ageDays": 176,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1244,7 +1116,7 @@
     "contentsLoss": 0,
     "ageDays": 176,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1273,7 +1145,7 @@
     "contentsLoss": 0,
     "ageDays": 176,
     "dateLoaded": "2026-12-12T04:46:48.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1304,7 +1176,7 @@
     "contentsLoss": 0,
     "ageDays": 176,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1337,7 +1209,7 @@
     "contentsLoss": 100,
     "ageDays": 176,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1366,7 +1238,7 @@
     "contentsLoss": 0,
     "ageDays": 176,
     "dateLoaded": "2026-12-12T04:46:48.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1397,7 +1269,7 @@
     "contentsLoss": 0,
     "ageDays": 177,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1426,7 +1298,7 @@
     "contentsLoss": 0,
     "ageDays": 177,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1459,7 +1331,7 @@
     "contentsLoss": 0,
     "ageDays": 177,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1490,7 +1362,7 @@
     "contentsLoss": 0,
     "ageDays": 177,
     "dateLoaded": "2026-12-12T04:46:48.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1519,7 +1391,7 @@
     "contentsLoss": 0,
     "ageDays": 177,
     "dateLoaded": "2026-12-12T04:46:48.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1550,7 +1422,7 @@
     "contentsLoss": 0,
     "ageDays": 177,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1581,7 +1453,7 @@
     "contentsLoss": 1000,
     "ageDays": 177,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1613,7 +1485,7 @@
     "contentsLoss": 0,
     "ageDays": 178,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1646,7 +1518,7 @@
     "contentsLoss": 2000,
     "ageDays": 178,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1677,7 +1549,7 @@
     "contentsLoss": 0,
     "ageDays": 178,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1708,7 +1580,7 @@
     "contentsLoss": 0,
     "ageDays": 178,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1741,7 +1613,7 @@
     "contentsLoss": 0,
     "ageDays": 178,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1770,7 +1642,7 @@
     "contentsLoss": 0,
     "ageDays": 178,
     "dateLoaded": "2026-12-12T04:46:48.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1802,7 +1674,7 @@
     "contentsLoss": 0,
     "ageDays": 179,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1831,7 +1703,7 @@
     "contentsLoss": 0,
     "ageDays": 179,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1862,7 +1734,7 @@
     "contentsLoss": 0,
     "ageDays": 179,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1891,7 +1763,7 @@
     "contentsLoss": 0,
     "ageDays": 179,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1922,7 +1794,7 @@
     "contentsLoss": 75,
     "ageDays": 179,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1951,7 +1823,7 @@
     "contentsLoss": 0,
     "ageDays": 179,
     "dateLoaded": "2026-12-12T04:46:48.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1980,7 +1852,7 @@
     "contentsLoss": 0,
     "ageDays": 180,
     "dateLoaded": "2026-12-12T04:46:48.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -2009,7 +1881,7 @@
     "contentsLoss": 0,
     "ageDays": 180,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -2038,7 +1910,7 @@
     "contentsLoss": 0,
     "ageDays": 180,
     "dateLoaded": "2026-12-12T04:46:48.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -2067,7 +1939,7 @@
     "contentsLoss": 0,
     "ageDays": 180,
     "dateLoaded": "2026-12-12T04:46:48.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -2096,7 +1968,7 @@
     "contentsLoss": 0,
     "ageDays": 180,
     "dateLoaded": "2026-12-12T04:46:48.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -2128,7 +2000,7 @@
     "contentsLoss": 100000,
     "ageDays": 181,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -2157,7 +2029,7 @@
     "contentsLoss": 0,
     "ageDays": 181,
     "dateLoaded": "2026-12-12T04:46:48.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -2187,7 +2059,7 @@
     "contentsLoss": 0,
     "ageDays": 181,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -2216,7 +2088,7 @@
     "contentsLoss": 0,
     "ageDays": 182,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -2245,7 +2117,7 @@
     "contentsLoss": 0,
     "ageDays": 182,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -2274,7 +2146,7 @@
     "contentsLoss": 0,
     "ageDays": 182,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -2305,7 +2177,7 @@
     "contentsLoss": 0,
     "ageDays": 182,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -2334,7 +2206,7 @@
     "contentsLoss": 0,
     "ageDays": 183,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -2364,7 +2236,7 @@
     "contentsLoss": 0,
     "ageDays": 183,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -2393,7 +2265,7 @@
     "contentsLoss": 0,
     "ageDays": 183,
     "dateLoaded": "2026-12-12T04:46:48.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -2422,7 +2294,7 @@
     "contentsLoss": 0,
     "ageDays": 183,
     "dateLoaded": "2026-12-12T04:46:48.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -2451,7 +2323,7 @@
     "contentsLoss": 0,
     "ageDays": 183,
     "dateLoaded": "2026-12-12T04:46:48.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -2480,7 +2352,7 @@
     "contentsLoss": 0,
     "ageDays": 183,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -2509,7 +2381,7 @@
     "contentsLoss": 0,
     "ageDays": 183,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -2540,7 +2412,7 @@
     "contentsLoss": 0,
     "ageDays": 183,
     "dateLoaded": "2026-12-12T04:46:44.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -2569,7 +2441,7 @@
     "contentsLoss": 0,
     "ageDays": 183,
     "dateLoaded": "2026-12-12T04:46:48.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -2598,7 +2470,7 @@
     "contentsLoss": 0,
     "ageDays": 183,
     "dateLoaded": "2026-12-12T04:46:48.000Z",
-    "lastChecked": "2026-12-17T02:42:00.234Z",
+    "lastChecked": "2026-12-17T09:26:43.095Z",
     "buildVersion": "v16-sort-search-diagnostics"
   }
 ]

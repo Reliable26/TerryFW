@@ -25,9 +25,9 @@
     "incidentNumber": "26-0155243",
     "propertyLoss": 5000,
     "contentsLoss": 0,
-    "ageDays": 178,
+    "ageDays": 179,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -54,9 +54,9 @@
     "incidentNumber": "26-0155149",
     "propertyLoss": 0,
     "contentsLoss": 0,
-    "ageDays": 178,
+    "ageDays": 179,
     "dateLoaded": "2026-12-24T04:46:50.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -83,9 +83,9 @@
     "incidentNumber": "26-0155120",
     "propertyLoss": 0,
     "contentsLoss": 0,
-    "ageDays": 178,
+    "ageDays": 179,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -112,9 +112,9 @@
     "incidentNumber": "26-0154999",
     "propertyLoss": 0,
     "contentsLoss": 0,
-    "ageDays": 178,
+    "ageDays": 179,
     "dateLoaded": "2026-12-24T04:46:50.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -145,9 +145,9 @@
     "incidentNumber": "26-0154892",
     "propertyLoss": 5000,
     "contentsLoss": 0,
-    "ageDays": 178,
+    "ageDays": 179,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -176,9 +176,9 @@
     "incidentNumber": "26-0154812",
     "propertyLoss": 30000,
     "contentsLoss": 0,
-    "ageDays": 179,
+    "ageDays": 180,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -207,9 +207,9 @@
     "incidentNumber": "26-0154747",
     "propertyLoss": 25000,
     "contentsLoss": 5000,
-    "ageDays": 179,
+    "ageDays": 180,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -236,9 +236,9 @@
     "incidentNumber": "26-0154617",
     "propertyLoss": 0,
     "contentsLoss": 0,
-    "ageDays": 179,
+    "ageDays": 180,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -265,9 +265,9 @@
     "incidentNumber": "26-0154568",
     "propertyLoss": 0,
     "contentsLoss": 0,
-    "ageDays": 179,
+    "ageDays": 180,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -297,9 +297,9 @@
     "incidentNumber": "26-0154537",
     "propertyLoss": 500,
     "contentsLoss": 50,
-    "ageDays": 179,
+    "ageDays": 180,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -328,9 +328,9 @@
     "incidentNumber": "26-0154468",
     "propertyLoss": 1500,
     "contentsLoss": 0,
-    "ageDays": 180,
+    "ageDays": 181,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -361,9 +361,9 @@
     "incidentNumber": "26-0154441",
     "propertyLoss": 15000,
     "contentsLoss": 3000,
-    "ageDays": 180,
+    "ageDays": 181,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -390,9 +390,9 @@
     "incidentNumber": "26-0154318",
     "propertyLoss": 0,
     "contentsLoss": 0,
-    "ageDays": 180,
+    "ageDays": 181,
     "dateLoaded": "2026-12-24T04:46:50.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -422,9 +422,9 @@
     "incidentNumber": "26-0154307",
     "propertyLoss": 5000,
     "contentsLoss": 50,
-    "ageDays": 180,
+    "ageDays": 181,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -451,9 +451,9 @@
     "incidentNumber": "26-0154300",
     "propertyLoss": 0,
     "contentsLoss": 0,
-    "ageDays": 180,
+    "ageDays": 181,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -480,9 +480,9 @@
     "incidentNumber": "26-0154103",
     "propertyLoss": 0,
     "contentsLoss": 0,
-    "ageDays": 180,
+    "ageDays": 181,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -513,9 +513,9 @@
     "incidentNumber": "26-0154021",
     "propertyLoss": 5000,
     "contentsLoss": 100,
-    "ageDays": 180,
+    "ageDays": 181,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -542,9 +542,9 @@
     "incidentNumber": "26-0154014",
     "propertyLoss": 0,
     "contentsLoss": 0,
-    "ageDays": 180,
+    "ageDays": 181,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -571,9 +571,9 @@
     "incidentNumber": "26-0153875",
     "propertyLoss": 0,
     "contentsLoss": 0,
-    "ageDays": 181,
+    "ageDays": 182,
     "dateLoaded": "2026-12-24T04:46:50.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -603,9 +603,9 @@
     "incidentNumber": "26-0153869",
     "propertyLoss": 30000,
     "contentsLoss": 3000,
-    "ageDays": 181,
+    "ageDays": 182,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -632,9 +632,9 @@
     "incidentNumber": "26-0153670",
     "propertyLoss": 0,
     "contentsLoss": 0,
-    "ageDays": 181,
+    "ageDays": 182,
     "dateLoaded": "2026-12-24T04:46:50.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -661,9 +661,9 @@
     "incidentNumber": "26-0153598",
     "propertyLoss": 0,
     "contentsLoss": 0,
-    "ageDays": 182,
+    "ageDays": 183,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -690,9 +690,9 @@
     "incidentNumber": "26-0153577",
     "propertyLoss": 0,
     "contentsLoss": 0,
-    "ageDays": 182,
+    "ageDays": 183,
     "dateLoaded": "2026-12-24T04:46:50.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -721,9 +721,9 @@
     "incidentNumber": "26-0153524",
     "propertyLoss": 2000,
     "contentsLoss": 0,
-    "ageDays": 182,
+    "ageDays": 183,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -750,9 +750,9 @@
     "incidentNumber": "26-0153500",
     "propertyLoss": 0,
     "contentsLoss": 0,
-    "ageDays": 182,
+    "ageDays": 183,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -780,9 +780,9 @@
     "incidentNumber": "26-0153497",
     "propertyLoss": 0,
     "contentsLoss": 0,
-    "ageDays": 182,
+    "ageDays": 183,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -809,9 +809,9 @@
     "incidentNumber": "26-0153496",
     "propertyLoss": 0,
     "contentsLoss": 0,
-    "ageDays": 182,
+    "ageDays": 183,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -838,9 +838,9 @@
     "incidentNumber": "26-0153490",
     "propertyLoss": 0,
     "contentsLoss": 0,
-    "ageDays": 182,
+    "ageDays": 183,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -868,9 +868,9 @@
     "incidentNumber": "26-0153336",
     "propertyLoss": 0,
     "contentsLoss": 0,
-    "ageDays": 182,
+    "ageDays": 183,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -897,9 +897,9 @@
     "incidentNumber": "26-0153330",
     "propertyLoss": 0,
     "contentsLoss": 0,
-    "ageDays": 182,
+    "ageDays": 183,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -926,9 +926,9 @@
     "incidentNumber": "26-0153294",
     "propertyLoss": 0,
     "contentsLoss": 0,
-    "ageDays": 182,
+    "ageDays": 183,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -959,9 +959,9 @@
     "incidentNumber": "26-0153239",
     "propertyLoss": 1500,
     "contentsLoss": 100,
-    "ageDays": 182,
+    "ageDays": 183,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -992,9 +992,9 @@
     "incidentNumber": "26-0153200",
     "propertyLoss": 250000,
     "contentsLoss": 25000,
-    "ageDays": 182,
+    "ageDays": 183,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   },
   {
@@ -1025,220 +1025,9 @@
     "incidentNumber": "26-0153178",
     "propertyLoss": 50000,
     "contentsLoss": 20000,
-    "ageDays": 182,
-    "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
-    "buildVersion": "v16-sort-search-diagnostics"
-  },
-  {
-    "propertyName": "Property name not yet verified",
-    "address": "4200 HOWIE CR, Charlotte NC",
-    "county": "Mecklenburg",
-    "propertyType": "Single-Family Strategic",
-    "fireDate": "2026-06-24",
-    "sourceTitle": "Charlotte CFD Public Incident Reports",
-    "sourceUrl": "https://data.charlottenc.gov/datasets/charlotte::cfd-public-incident-reports-all/explore",
-    "sourceType": "Public incident data",
-    "opportunityScore": 30,
-    "status": "Confirmed Fire",
-    "whyFlagged": "140 Natural vegetation fire, other | 419 1 or 2 family dwelling | 11 Extinguishment by fire service personnel",
-    "whyThisMatters": "CFD coded this as Fire code 140. The opportunity depends on whether the address is tied to a target property and whether there is smoke, water, exterior, utility, or reconstruction impact. The listed property use is 419 1 or 2 family dwelling. Use this as a verification lead rather than assuming a full restoration opportunity. Verify the property name and current repair status before outreach.",
-    "recommendedServices": [
-      "Fire Restoration",
-      "Smoke Cleaning",
-      "Water Mitigation Review",
-      "Reconstruction Review"
-    ],
-    "incidentCode": 140,
-    "incidentType": "140 Natural vegetation fire, other",
-    "incidentNumber": "26-0153129",
-    "propertyLoss": 0,
-    "contentsLoss": 0,
     "ageDays": 183,
     "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
-    "buildVersion": "v16-sort-search-diagnostics"
-  },
-  {
-    "propertyName": "Property name not yet verified",
-    "address": "9700 SOUTH BV, Charlotte NC",
-    "county": "Mecklenburg",
-    "propertyType": "Needs Property Verification",
-    "fireDate": "2026-06-24",
-    "sourceTitle": "Charlotte CFD Public Incident Reports",
-    "sourceUrl": "https://data.charlottenc.gov/datasets/charlotte::cfd-public-incident-reports-all/explore",
-    "sourceType": "Public incident data",
-    "opportunityScore": 45,
-    "status": "Confirmed Fire",
-    "whyFlagged": "130 Mobile property (vehicle) fire, other | 931 Open land or field | 11 Extinguishment by fire service personnel",
-    "whyThisMatters": "CFD coded this as Fire code 130. The opportunity depends on whether the address is tied to a target property and whether there is smoke, water, exterior, utility, or reconstruction impact. The listed property use is 931 Open land or field. CFD records also show reported property loss of $5,000, which increases the chance that repairs, documentation, or follow-up scoping may be needed. Use this as a verification lead rather than assuming a full restoration opportunity. Verify the property name and current repair status before outreach.",
-    "recommendedServices": [
-      "Fire Restoration",
-      "Smoke Cleaning",
-      "Water Mitigation Review",
-      "Reconstruction Review",
-      "Insurance Documentation Support",
-      "Building Condition Assessment"
-    ],
-    "incidentCode": 130,
-    "incidentType": "130 Mobile property (vehicle) fire, other",
-    "incidentNumber": "26-0153107",
-    "propertyLoss": 5000,
-    "contentsLoss": 0,
-    "ageDays": 183,
-    "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
-    "buildVersion": "v16-sort-search-diagnostics"
-  },
-  {
-    "propertyName": "Property name not yet verified",
-    "address": "0 S I-77 HY, Charlotte NC",
-    "county": "Mecklenburg",
-    "propertyType": "Needs Property Verification",
-    "fireDate": "2026-06-24",
-    "sourceTitle": "Charlotte CFD Public Incident Reports",
-    "sourceUrl": "https://data.charlottenc.gov/datasets/charlotte::cfd-public-incident-reports-all/explore",
-    "sourceType": "Public incident data",
-    "opportunityScore": 30,
-    "status": "Confirmed Fire",
-    "whyFlagged": "150 Outside rubbish fire, other | 961 Highway or divided highway | 11 Extinguishment by fire service personnel",
-    "whyThisMatters": "CFD coded this as Fire code 150. The opportunity depends on whether the address is tied to a target property and whether there is smoke, water, exterior, utility, or reconstruction impact. The listed property use is 961 Highway or divided highway. Use this as a verification lead rather than assuming a full restoration opportunity. Verify the property name and current repair status before outreach.",
-    "recommendedServices": [
-      "Fire Restoration",
-      "Smoke Cleaning",
-      "Water Mitigation Review",
-      "Reconstruction Review"
-    ],
-    "incidentCode": 150,
-    "incidentType": "150 Outside rubbish fire, other",
-    "incidentNumber": "26-0153065",
-    "propertyLoss": 0,
-    "contentsLoss": 0,
-    "ageDays": 183,
-    "dateLoaded": "2026-12-24T04:46:50.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
-    "buildVersion": "v16-sort-search-diagnostics"
-  },
-  {
-    "propertyName": "Property name not yet verified",
-    "address": "0 S I-85 HY, Charlotte NC",
-    "county": "Mecklenburg",
-    "propertyType": "Needs Property Verification",
-    "fireDate": "2026-06-24",
-    "sourceTitle": "Charlotte CFD Public Incident Reports",
-    "sourceUrl": "https://data.charlottenc.gov/datasets/charlotte::cfd-public-incident-reports-all/explore",
-    "sourceType": "Public incident data",
-    "opportunityScore": 45,
-    "status": "Confirmed Fire",
-    "whyFlagged": "132 Road freight or transport vehicle fire | 961 Highway or divided highway | 10 Fire Control or Extinguishment, Other",
-    "whyThisMatters": "This is a vehicle or equipment fire. It should only be treated as an opportunity if it occurred at or damaged a target property, loading area, exterior wall, canopy, parking deck, warehouse, or commercial equipment area. The listed property use is 961 Highway or divided highway. CFD records also show reported property loss of $20,000, which increases the chance that repairs, documentation, or follow-up scoping may be needed. The likely scope would be smoke exposure review, exterior cleanup, façade/door repair, or pavement/loading-area cleanup rather than interior mitigation. Verify the property name and current repair status before outreach.",
-    "recommendedServices": [
-      "Exterior Damage Review",
-      "Smoke Exposure Review",
-      "Pavement / Loading Area Cleanup",
-      "Building Envelope Review",
-      "Insurance Documentation Support",
-      "Building Condition Assessment"
-    ],
-    "incidentCode": 132,
-    "incidentType": "132 Road freight or transport vehicle fire",
-    "incidentNumber": "26-0153060",
-    "propertyLoss": 20000,
-    "contentsLoss": 0,
-    "ageDays": 183,
-    "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
-    "buildVersion": "v16-sort-search-diagnostics"
-  },
-  {
-    "propertyName": "Property name not yet verified",
-    "address": "8200 DAVE MCKINNEY AV, Charlotte NC",
-    "county": "Mecklenburg",
-    "propertyType": "Multifamily",
-    "fireDate": "2026-06-24",
-    "sourceTitle": "Charlotte CFD Public Incident Reports",
-    "sourceUrl": "https://data.charlottenc.gov/datasets/charlotte::cfd-public-incident-reports-all/explore",
-    "sourceType": "Public incident data",
-    "opportunityScore": 80,
-    "status": "Confirmed Fire",
-    "whyFlagged": "112 Fires in structures other than in a building | 429 Multifamily dwellings | 87 Investigate fire out on arrival",
-    "whyThisMatters": "This fire occurred in a structure other than a main building. That can still create opportunity if the structure supports a commercial, multifamily, school, healthcare, or hospitality operation, especially where smoke, utilities, exterior components, or adjacent buildings were affected. The listed property use is 429 Multifamily dwellings. CFD records also show reported property loss of $500 and reported contents loss of $100, which increases the chance that repairs, documentation, or follow-up scoping may be needed. This should be reviewed for exterior repairs, cleanup, and possible secondary damage to the main property. Verify the property name and current repair status before outreach.",
-    "recommendedServices": [
-      "Fire Restoration",
-      "Smoke Cleaning",
-      "Water Mitigation",
-      "Reconstruction",
-      "Interior Build Back",
-      "Commercial Reconstruction",
-      "Insurance Documentation Support",
-      "Building Condition Assessment"
-    ],
-    "incidentCode": 112,
-    "incidentType": "112 Fires in structures other than in a building",
-    "incidentNumber": "26-0152999",
-    "propertyLoss": 500,
-    "contentsLoss": 100,
-    "ageDays": 183,
-    "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
-    "buildVersion": "v16-sort-search-diagnostics"
-  },
-  {
-    "propertyName": "Property name not yet verified",
-    "address": "1200 N WENDOVER RD, Charlotte NC",
-    "county": "Mecklenburg",
-    "propertyType": "Needs Property Verification",
-    "fireDate": "2026-06-24",
-    "sourceTitle": "Charlotte CFD Public Incident Reports",
-    "sourceUrl": "https://data.charlottenc.gov/datasets/charlotte::cfd-public-incident-reports-all/explore",
-    "sourceType": "Public incident data",
-    "opportunityScore": 30,
-    "status": "Confirmed Fire",
-    "whyFlagged": "151 Outside rubbish, trash or waste fire | 921 Bridge, trestle | 11 Extinguishment by fire service personnel",
-    "whyThisMatters": "This is an outside rubbish/dumpster-type fire. Most of these are low value unless the fire was close enough to damage siding, doors, trash enclosures, compactor areas, windows, roofing, or a commercial/multifamily building exterior. The listed property use is 921 Bridge, trestle. This should be treated as a quick verification item rather than a high-priority call unless damage is confirmed. Verify the property name and current repair status before outreach.",
-    "recommendedServices": [
-      "Exterior Damage Review",
-      "Smoke Exposure Review",
-      "Building Envelope Review",
-      "Roofing / Siding Review"
-    ],
-    "incidentCode": 151,
-    "incidentType": "151 Outside rubbish, trash or waste fire",
-    "incidentNumber": "26-0152919",
-    "propertyLoss": 0,
-    "contentsLoss": 0,
-    "ageDays": 183,
-    "dateLoaded": "2026-12-24T04:46:50.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
-    "buildVersion": "v16-sort-search-diagnostics"
-  },
-  {
-    "propertyName": "Property name not yet verified",
-    "address": "9700 FERNSPRAY RD, Charlotte NC",
-    "county": "Mecklenburg",
-    "propertyType": "Needs Property Verification",
-    "fireDate": "2026-06-24",
-    "sourceTitle": "Charlotte CFD Public Incident Reports",
-    "sourceUrl": "https://data.charlottenc.gov/datasets/charlotte::cfd-public-incident-reports-all/explore",
-    "sourceType": "Public incident data",
-    "opportunityScore": 30,
-    "status": "Confirmed Fire",
-    "whyFlagged": "118 Trash or rubbish fire, contained | 936 Vacant lot | 11 Extinguishment by fire service personnel",
-    "whyThisMatters": "This is a trash or rubbish fire inside a structure with no reported flame damage. The likely opportunity is targeted smoke cleaning, odor control, residue removal, drywall/paint review, and documentation rather than full reconstruction. The listed property use is 936 Vacant lot. This should be prioritized when it involves a target property type or common area where tenant/customer complaints may continue after the incident. Verify the property name and current repair status before outreach.",
-    "recommendedServices": [
-      "Smoke Cleaning",
-      "Odor Control",
-      "Interior Cleaning",
-      "Drywall / Paint Review"
-    ],
-    "incidentCode": 118,
-    "incidentType": "118 Trash or rubbish fire, contained",
-    "incidentNumber": "26-0152809",
-    "propertyLoss": 0,
-    "contentsLoss": 0,
-    "ageDays": 183,
-    "dateLoaded": "2026-12-24T04:46:46.000Z",
-    "lastChecked": "2026-12-24T21:23:54.017Z",
+    "lastChecked": "2026-12-25T01:37:21.679Z",
     "buildVersion": "v16-sort-search-diagnostics"
   }
 ]
